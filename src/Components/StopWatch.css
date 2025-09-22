@@ -1,0 +1,42 @@
+.time-display{
+    color:white ;
+    font-size: 55px;
+}
+.time-buttons{
+    display: flex;
+    gap: 20px;
+}
+.time-buttons button{
+    padding: 10px;
+    border-radius: 10px;
+    font-size: larger;
+    font-weight:800 ;
+    border: 2px solid black;
+    background-color: rgb(60, 85, 72);
+    color: white;
+    box-shadow: 4px 4px 8px rgba(250, 248, 248, 0.3);
+}
+.lap-box{
+    display: flex;
+    flex-direction: column;
+}
+.laps{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+.laps h1{
+    color: white;
+}
+.laps button{
+    height: 30px;
+    width: 30px;
+    color: white;
+    font-weight: 700;
+    font-size: 20px;
+    background-color: rgb(60, 85, 72);
+    box-shadow: 4px 4px 8px rgba(250, 248, 248, 0.3);
+    border: 2px solid black;
+    border-radius: 5px;
+}
